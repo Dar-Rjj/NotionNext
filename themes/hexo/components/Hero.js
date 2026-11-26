@@ -36,7 +36,8 @@ const Hero = props => {
         .then(() => {
           if (!disposed && window.Typed) {
             typedInstance = new window.Typed('#typed', {
-              strings: GREETING_WORDS.split(','),
+              // strings: GREETING_WORDS.split(','),
+              strings: [GREETING_WORDS],
               typeSpeed: GREETING_WORDS_TYPE_SPEED,
               backSpeed: GREETING_WORDS_BACK_SPEED,
               backDelay: 400,
